@@ -3,8 +3,9 @@
 > Project is built mainly with `nextjs`, `react server component` and `supabase`.
 
 [![CI](https://github.com/hyochan/github-stats/actions/workflows/ci.yml/badge.svg)](https://github.com/hyochan/github-stats/actions/workflows/ci.yml)
-![Vercel](https://therealsujitk-vercel-badge.vercel.app/?app=stats.hyo.dev)
+![Vercel](https://therealsujitk-vercel-badge.vercel.app/?app=github-stats)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
+
 
 ## Previews
 
